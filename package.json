@@ -1,0 +1,27 @@
+{
+  "name": "unified-memory-mcp",
+  "version": "1.0.0",
+  "description": "Local memory vault exposed over MCP for Codex and other clients.",
+  "main": "src/server.js",
+  "bin": {
+    "unified-memory-mcp": "src/server.js"
+  },
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "http": "node src/http-server.js",
+    "start": "node src/server.js",
+    "smoke:http": "node scripts/smoke-http.js",
+    "smoke": "node scripts/smoke-mcp.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  }
+}
